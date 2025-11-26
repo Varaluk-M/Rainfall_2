@@ -1,0 +1,1 @@
+1 เพิ่ม database table => "basestation"
